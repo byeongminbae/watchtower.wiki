@@ -1,1 +1,3 @@
-https://github.com/byeongminbae/watchtower/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD
+- [요구사항](https://github.com/byeongminbae/watchtower/wiki/요구사항)
+- [초기 API 설계](https://github.com/byeongminbae/watchtower/wiki/초기-API-설계)
+- [초기 ERD 설계](https://github.com/byeongminbae/watchtower/wiki/초기-ERD-설계)
